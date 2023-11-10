@@ -39,18 +39,30 @@ Mide el reflejo de una superficie usando una luz roja, verde y luego azul.
 devuelve : Tupla de reflexiones para luz roja, verde y azul, cada una con un rango de 0,0 (sin reflexión) a 100,0 (alta reflexión).
 
 EJEMPLOS
-if color == Color.BLUE:
-    ev3.speaker.say('blue')
-    belt_motor.run_target(500, 10)
-elif color == Color.GREEN:
-    ev3.speaker.say('green')
-    belt_motor.run_target(500, 132)
-elif color == Color.YELLOW:
-    ev3.speaker.say('yellow')
-    belt_motor.run_target(500, 360)
-elif color == Color.RED:
-    ev3.speaker.say('red')
-    belt_motor.run_target(500, 530)
+*  `if color == Color.BLUE:`
+
+      `ev3.speaker.say('blue')`
+
+      `belt_motor.run_target(500, 10)`
+
+*  `elif color == Color.GREEN:`
+
+      `ev3.speaker.say('green')`
+
+      `belt_motor.run_target(500, 132)`
+
+*  `elif color == Color.YELLOW:`
+
+      `ev3.speaker.say('yellow')`
+
+      `belt_motor.run_target(500, 360)`
+
+*  `elif color == Color.RED:`
+
+      `ev3.speaker.say('red')`
+
+      `belt_motor.run_target(500, 530)`
+
 
 
 
