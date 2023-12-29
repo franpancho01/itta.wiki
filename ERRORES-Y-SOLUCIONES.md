@@ -18,8 +18,14 @@ Aveces no detecta los sensor
 Lo que recomendaría seria calibrar manualmente a través del mismo ev3.
 Lo q se debe hacer es intentarlo seguidamente así vuelve a funcionar .
 ### Soluciones para Python 
+Lo q se debe hacer es intentarlo seguidamente así vuelve a funcionar .
+### Soluciones para Python 
 La librería que se tiene que descargar es LEGO® MINDSTORMS® EV3 MicroPython.
+Lo que se debería hacer es fijarse si están bien conectados los cables en los puertos.
 
 ![](https://codeadam.ca/static/media/screenshot-visual-studio-ev3.f500abdf884b5359b9d5.png)
+
+
+
 
 
