@@ -63,6 +63,15 @@ EJEMPLOS
 
       `belt_motor.run_target(500, 530)`
 
+## CARACTERISTICAS:
+El EV3 Color Sensor es un sensor óptico que se utiliza para detectar colores y tonos. El sensor funciona utilizando una luz LED que ilumina el objeto que se va a detectar. Luego, el sensor mide la cantidad de luz reflejada y utiliza esta información para determinar el color o tono del objeto.
+
+El sensor está diseñado para ser fácil de usar y se puede controlar de varias maneras diferentes. Por ejemplo, se puede programar en el software EV3 para que detecte colores específicos y tome acciones en consecuencia. También se puede controlar directamente a través del control remoto EV3 incluido en el kit. Esto permite a los usuarios controlar el sensor de forma manual, lo que es útil para proyectos en los que se necesita una respuesta rápida del sensor.
+
+
+El sensor tiene una serie de características adicionales que lo hacen adecuado para proyectos de robótica avanzados. Por ejemplo, tiene una función de calibración que permite al sensor adaptarse a diferentes niveles de luz y colores. También tiene una función de luz ambiental que permite al sensor detectar la luz ambiente y ajustar su sensibilidad en consecuencia.
+
+
 
 
 
